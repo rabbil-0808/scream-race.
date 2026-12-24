@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Крик-гонка</title><link rel="stylesheet" href="/style.css"></head>
+<body class="host"><header><div class="logo">⚡ SCREAM<span>RACE</span></div><div class="tag">LIVE MULTIPLAYER • TOP VIEW</div></header>
+<main><section class="intro"><div class="eyebrow">ГРОМЧЕ КРИК — БЫСТРЕЕ МАШИНА</div><h1>ЗАВЕДИ <span>ГОНКУ</span></h1><p>Сканируй QR-код, введи имя и выходи на трассу!</p></section>
+<section class="layout"><aside class="join"><h2>ПОДКЛЮЧАЙСЯ К ИГРЕ</h2><div class="qr"><img id="qr" alt="QR для входа"></div><div class="room-label">КОД КОМНАТЫ</div><div class="room-code" id="roomCode">------</div><div class="small" id="joinUrl"></div></aside>
+<section class="race"><div class="race-top"><h2>🏁 ГОНОЧНАЯ ТРАССА</h2><div id="status" class="status">ОЖИДАНИЕ ИГРОКОВ</div></div>
+<div class="canvas-wrap"><canvas id="track" width="1100" height="650"></canvas><div id="overlay" class="overlay">ЖДЁМ УЧАСТНИКОВ…</div></div>
+<div class="race-bottom"><div><b id="count">0</b><span> / 150 ИГРОКОВ</span></div><button id="start" class="btn" disabled>▶ НАЧАТЬ ГОНКУ</button><button id="again" class="btn hidden">↻ НОВЫЙ ЗАЕЗД</button></div><div id="winner" class="winner hidden"></div></section></section></main>
+<footer>NEON STREET CIRCUIT <span>•</span> SOUND POWERED RACING</footer>
+<script src="/socket.io/socket.io.js"></script><script src="/host.js"></script></body></html>

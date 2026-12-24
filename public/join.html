@@ -1,0 +1,7 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Твой болид</title><link rel="stylesheet" href="/style.css"></head><body class="phone"><main class="phone-main">
+<div class="logo">⚡ SCREAM<span>RACE</span></div><div class="eyebrow">ТВОЯ ГОНКА НАЧИНАЕТСЯ ЗДЕСЬ</div><h1>ВЫХОДИ<br><span>НА ТРАССУ</span></h1>
+<section id="entry" class="phone-panel"><label for="roomCodeInput">КОД КОМНАТЫ</label><input id="roomCodeInput" maxlength="6" placeholder="Например, A1B2C3" autocomplete="off">
+<label for="name">ИМЯ ИГРОКА</label><input id="name" maxlength="18" placeholder="Введи своё имя" autocomplete="nickname"><button id="join" class="btn wide">ВОЙТИ В ИГРУ</button><div id="error" class="error"></div></section>
+<section id="dashboard" class="phone-panel hidden"><div class="player-name" id="playerName">ИГРОК</div><div class="my-car" id="myCar">🏎️</div><div class="car-caption">ТВОЙ БОЛИД</div><div class="sound-row"><span>УРОВЕНЬ ЗВУКА</span><b id="db">— dB</b></div><div class="meter"><div id="meterFill"></div></div><div class="sound-state" id="soundState">МИКРОФОН ВЫКЛЮЧЕН</div><button id="mic" class="btn wide">🎤 ВКЛЮЧИТЬ МИКРОФОН</button><p class="hint" id="hint">Когда ведущий начнёт гонку, кричи — машина ускорится!</p><div class="phone-rank" id="rank">ОЖИДАНИЕ СТАРТА</div></section>
+<p class="privacy">ЗВУК НЕ ЗАПИСЫВАЕТСЯ. ПЕРЕДАЁТСЯ ТОЛЬКО УРОВЕНЬ ГРОМКОСТИ.</p></main>
+<script src="/socket.io/socket.io.js"></script><script src="/join.js"></script></body></html>
